@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+main header {
+    background-image: url("../images/Header.png");
+    object-fit: none;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    
+    height: 459px;
+    background-size: cover;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+main header h1 {
+    font-family: 'Luckiest Guy';
+    color: white;
+    font-weight: 400;
+    font-size: 3rem;
+    
+}
+
+main header p {
+    color: white;
+    font-size: 1rem;
+}
+
+.buttons button {
+    width: auto;
+    height: 32px;
+    padding: 0 20px;
+    border-radius: 28px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-download-windows {
+    background-color: #fff;
+}
+
+.btn-discord-navegator {
+    background-color: #000000;
+    color: #fff;
+}
